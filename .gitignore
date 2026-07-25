@@ -1,0 +1,7 @@
+venv/
+.env
+*.pem
+__pycache__/
+
+PRD.md
+TASKLIST.md
