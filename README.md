@@ -43,7 +43,7 @@ The two-endpoint design exists because GitHub requires a response within 10 seco
 | GitHub account | Where the App will be registered and installed |
 | [Vercel](https://vercel.com) account | Free Hobby tier is sufficient |
 | [Upstash](https://upstash.com) account | Free tier QStash, no credit card needed |
-| OpenAI API key | Billed per token; costs are very low with `gpt-4o-mini` |
+| OpenAI API key | Billed per token; costs are very low with `gpt-5.4-mini` |
 
 ---
 
